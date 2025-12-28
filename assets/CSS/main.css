@@ -1,0 +1,33 @@
+@import url(./settings.css);
+@import url(./home/header/header.css);
+@import url(./home/banner/banner.css);
+@import url(./home/storyline/storyline.css);
+@import url(./home/amazing/amazing.css);
+@import url(./home/banners/banner.css);
+@import url(./home/categories/categories.css);
+@import url(./home/popular-brands/popular.css);
+@import url(./home/products-slider/products.css);
+@import url(./home/video-part/video.css);
+@import url(./home/sellers/sellers.css);
+@import url(./home/for-read/reading.css);
+@import url(./home/footer/footer.css);
+@import url(./home/fixed-bar/fixed.css);
+@import url(./home/grid-products/grid-products.css);
+@import url(./home/most-sellers/most.css);
+
+
+
+
+@import url(./best-sellers/header/header.css);
+@import url(./best-sellers/body/body.css);
+@import url(./best-sellers/footer/footer.css);
+
+
+
+@import url(./selldigi/header/header.css);
+@import url(./selldigi/banner/banner.css);
+@import url(./selldigi/process/process.css);
+@import url(./selldigi/documents1/documents.css);
+@import url(./selldigi/comision/comision.css);
+@import url(./selldigi/sending/sending.css);
+@import url(./selldigi/storiess/stories.css);

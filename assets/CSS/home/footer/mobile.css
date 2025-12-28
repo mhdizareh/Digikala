@@ -1,0 +1,253 @@
+/* start mobile-footer */
+.mobile {
+  width: 100%;
+  height: auto !important;
+}
+.mobile > .mobile-footer {
+  width: 100%;
+  height: 100%;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.mobile > .mobile-footer > .up {
+  width: 101.87px;
+  height: 31.8px;
+  margin: 0 auto;
+}
+.mobile > .mobile-footer > .up > a {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  color: #fff;
+  padding: 6px 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(242, 242, 242);
+}
+.mobile > .mobile-footer > .up > a > span {
+  font-family: iranyekanbold;
+  font-size: 11px;
+  color: rgb(66, 71, 80);
+}
+.mobile > .mobile-footer > .main {
+  width: 100%;
+  height: 128px;
+}
+.mobile > .mobile-footer > .main > .first-row,
+.app {
+  width: 100%;
+  height: 64px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgb(240, 240, 241);
+}
+.mobile > .mobile-footer > .main > .first-row > .items {
+  width: 156.69px;
+  height: 47.2px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.mobile > .mobile-footer > .main > .first-row > .items > .svg {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgb(242, 242, 242);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mobile > .mobile-footer > .main > .first-row > .items > .svg > svg {
+  width: 20px;
+  height: 20px;
+}
+.mobile > .mobile-footer > .main > .first-row > .items > .txt {
+  width: 112.65px;
+  height: 47.2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.mobile > .mobile-footer > .main > .first-row > .items > .txt > .top {
+  height: 21.6px;
+  font-family: iranyekanbold;
+  font-size: 12px;
+  line-height: 21.6px;
+}
+.mobile > .mobile-footer > .main > .first-row > .items > .txt > .bottom {
+  height: 21.6px;
+  font-family: iranyekanbold;
+  font-size: 11.5px;
+  color: rgb(129, 133, 139);
+  line-height: 21.6px;
+}
+.mobile > .mobile-footer > .main > .first-row > a.btn {
+  width: 59.4px;
+  height: 32px;
+  background-color: rgb(242, 242, 242);
+  border-radius: 9999px;
+  text-align: center;
+  line-height: 25px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mobile > .mobile-footer > .main > .first-row > a.btn > span {
+  font-family: iranyekanbold;
+  color: rgb(66, 71, 80);
+  font-size: 11px;
+  text-align: center;
+}
+.mobile > .mobile-footer > .main > .app > .items {
+  width: 156.69px;
+  height: 47.2px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.mobile > .mobile-footer > .main > .app > .items > .svg {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgb(242, 242, 242);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mobile > .mobile-footer > .main > .app > .items > .svg > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.mobile > .mobile-footer > .main > .app > .items > .txt {
+  width: 112.65px;
+  height: 47.2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.mobile > .mobile-footer > .main > .app > .items > .txt > .top {
+  height: 21.6px;
+  font-family: iranyekanbold;
+  font-size: 12px;
+  line-height: 21.6px;
+}
+.mobile > .mobile-footer > .main > .app > .items > .txt > .bottom {
+  height: 21.6px;
+  font-family: iranyekanbold;
+  font-size: 11.5px;
+  color: rgb(129, 133, 139);
+  line-height: 21.6px;
+}
+.mobile > .mobile-footer > .main > .app > a.btn {
+  width: 59.4px;
+  height: 32px;
+  background-color: rgb(242, 242, 242);
+  border-radius: 9999px;
+  text-align: center;
+  line-height: 25px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mobile > .mobile-footer > .main > .app > a.btn > span {
+  font-family: iranyekanbold;
+  color: rgb(66, 71, 80);
+  font-size: 11px;
+  text-align: center;
+}
+.mobile > .mobile-footer > .center {
+  width: 100%;
+  height: 158.25px;
+}
+.mobile > .mobile-footer > .center > .text {
+  width: 100%;
+  height: 52.75px;
+  border-bottom: 1px solid rgb(224, 224, 226);
+}
+.mobile > .mobile-footer > .introduction {
+  width: 100%;
+  height: 200.1px;
+  margin-top: 12px;
+  padding-bottom: 100px;
+}
+.mobile > .mobile-footer > .introduction > h1 {
+  width: 100%;
+  height: 20.73px;
+  margin-bottom: 8px;
+  font-family: iranyekanbold;
+  font-size: 12px;
+  line-height: 20px;
+  color: rgb(66, 71, 80);
+}
+.mobile > .mobile-footer > .introduction > p {
+  width: 100%;
+  font-family: iranyekanbold;
+  font-size: 10.5px;
+  color: rgb(129, 133, 139);
+  line-height: 200%;
+}
+.mobile > .mobile-footer > .introduction > .more {
+  width: 108.99px;
+  height: 30.1px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.mobile > .mobile-footer > .introduction > .more > span {
+  font-family: iranyekanbold;
+  color: rgb(161, 163, 168);
+  font-size: 13px;
+}
+
+/* mobile-footer bootstrap */
+.accordion-button::after {
+  margin-right: auto;
+  margin-left: 0 !important;
+}
+.accordion-item:first-of-type {
+  border: none;
+  border-bottom: 1px solid rgb(224, 224, 226);
+}
+.accordion-item:not(:first-of-type) {
+  border: none;
+  border-bottom: 1px solid rgb(224, 224, 226);
+}
+.accordion-item {
+  border-left: none;
+  border-top: none;
+  border-right: none;
+  font-family: iranyekanbold;
+  font-size: clamp(10px, 2.5vw, 13px);
+}
+.accordion-item:first-of-type > .accordion-header .accordion-button {
+  font-family: iranyekanbold;
+  font-size: clamp(10px, 2.5vw, 13px);
+}
+.accordion-button {
+  font-family: iranyekanbold;
+  font-size: clamp(10px, 2.5vw, 13px) !important;
+  font-weight: 700 !important;
+}
+.accordion {
+  height: 211px;
+  width: 100%;
+}
+footer.tabdesk {
+  display: none;
+}
+.bottom1{
+  display: none !important;
+}

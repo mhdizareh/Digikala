@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+html{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+main{
+    width:100%;
+}
+@font-face {
+    font-family: iranyekan ;
+    src: url(../fonts/iranyekanwebregular.e31c09af.woff2);
+}
+@font-face {
+    font-family: iranyekan2 ;
+    src: url(../fonts/iranyekanwebregular.b95439c1.b95439c1.woff);
+}
+@font-face {
+    font-family:iranyekanbold ;
+    src: url(../fonts/iranyekanwebbold.e298fdc6.e298fdc6.woff);
+}
+@font-face {
+    font-family:iranyekanmedium ;
+    src: url(../fonts/iranyekanwebmedium.2d4f96e5.2d4f96e5.woff);
+
+}
+@font-face {
+    font-family:iranyekanextrabold ;
+    src: url(../fonts/iranyekanwebextrabold.9346e9a2.9346e9a2.woff);
+}
+@font-face {
+    font-family:iranyekan3 ;
+    src: url(../fonts/cube.8f7add79.8f7add79.woff);
+}
+@font-face {
+    font-family: iyekan;
+    src: url(../fonts/cube.8f7add79.8f7add79.woff);
+}
+@font-face {
+    font-family: iyekan1;
+    src: url(../fonts/iranyekanwebbold.e298fdc6.e298fdc6.woff);
+}
+@font-face {
+    font-family: iyekan2;
+    src: url(../fonts/iranyekanwebextrabold.9346e9a2.9346e9a2.woff);
+}
+@font-face {
+    font-family: iyekan3;
+    src: url(../fonts/iranyekanwebmedium.2d4f96e5.2d4f96e5.woff);
+}
+@font-face {
+    font-family: iyekan4;
+    src: url(../fonts/iranyekanwebregular.b95439c1.b95439c1.woff);
+}
+@font-face {
+    font-family: iyekan5;
+    src: url(../fonts/iranyekanwebregular.e31c09af.woff2);
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  overflow: hidden;
+  list-style: none;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+hr{
+    margin-top: 12px !important;
+    margin-bottom: 0px !important;
+    color: rgb(240, 240, 241) !important;
+    background-color: rgb(207, 207, 209) ;
+    height: 8px !important;
+    width: 100%;
+    opacity: 1;
+
+}
+body{
+    scrollbar-width: none; 
+}
+
+a{
+    text-decoration: none;
+}
+p{
+    margin-bottom: 0px;
+}

@@ -1,0 +1,84 @@
+/* start banners */
+.banners {
+  width: calc(100% - 32px);
+  height: 240px;
+  margin-top: 20px;
+  margin: 20px 16px 0 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 8px;
+}
+
+.banners > .first {
+  width: 100%;
+  height: 48.5%;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.banners > .first > a {
+  width: 50%;
+  height: 100%;
+  display: inline-block;
+}
+.banners > .first > a > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.banners > .second {
+  width: 100%;
+  height: 48.5%;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.banners > .second > a {
+  width: 50%;
+  height: 100%;
+  display: inline-block;
+}
+.banners > .second > a > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+/* end banners */
+
+/* start twin banners */
+.twin-banners{
+  width: 100%;
+  height: clamp(260px, 90vw, 468px) !important;
+  display: flex;
+  flex-direction: column;
+  padding:20px 16px 0 16px;
+  gap: 8px;
+}
+.twin-banners>.img{
+  width: 100%;
+  height: 50%;
+}
+.twin-banners>.img>a{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+
+}
+.twin-banners>.img>a>img{
+  display: inline-block;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  position: relative;
+  overflow: hidden;
+}
+/* end twin banners */
+.banner-amz{
+  display:none !important;
+ } 

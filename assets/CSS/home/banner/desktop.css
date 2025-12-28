@@ -1,0 +1,67 @@
+.banner{
+  display: none;
+}
+
+.fullbanner{
+    width: 100%;
+    max-width: 1920px;
+    height: 400px;
+    
+}
+.fullbanner>.swiper-wrapper{
+    width: 100%;
+    height: 100%;
+}
+.fullbanner>.swiper-wrapper>.swiper-slide{
+    width: 100%;
+    height: 100%;
+}
+.fullbanner>.swiper-wrapper>.swiper-slide>a{
+    width: 100%;
+    height: 100%;
+}
+.fullbanner>.swiper-wrapper>.swiper-slide>a>img{
+    width: 100%;
+    height: 100%;
+}
+/* twin banners */
+.twin-banners{
+
+  width: 100%;
+  max-width: 1336px;
+  height: clamp(195px, 18vw, 264px);
+  margin: auto;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: row;
+  padding:0 16px 0 16px;
+  gap: 16px;
+}
+.twin-banners>.img{
+  width: 100%;
+  height: 100%;
+}
+.twin-banners>.img>a{
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.twin-banners>.img>a>img{
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+/* end twin banners */
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,303 @@
+/* start amazed */
+.amazed {
+  width: 100%;
+  height: 306.04px;
+  margin-top: 16px;
+  padding-bottom: 16px;
+  background: linear-gradient(225deg, rgb(116, 0, 25) 0%, rgb(60, 60, 59) 100%);
+}
+.amazed > .head {
+  width: 100%;
+  height: 58.04px;
+  padding: 20px 16px 12px 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.amazed > .head > .percent {
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+}
+.amazed > .head > .percent > svg {
+  width: 24px;
+  height: 24px;
+}
+.amazed > .head > .title {
+  width: 108px;
+  height: 20px;
+  margin-left: 16px;
+}
+.amazed > .head > .title > svg {
+  width: 108px;
+  height: 20px;
+}
+.amazed > .head > .timer {
+  width: 94px;
+  height: 24px;
+  display: flex;
+  flex-flow: row;
+  justify-content: space-around;
+  align-items: center;
+  align-self: start;
+}
+.amazed > .head > .timer > .squar {
+  width: 26px;
+  height: 26px;
+  background-color: #fff;
+  border-radius: 4px;
+}
+.amazed > .head > .timer > .squar > .time {
+  font-family: iranyekan;
+  font-size: 14px;
+  text-align: center;
+  justify-self: center;
+  line-height: 26px;
+}
+.amazed > .head > .timer > .colon {
+  color: white;
+  align-self: center;
+}
+.amazed > .head > a {
+  width: 40px;
+  height: 26px;
+  display: flex;
+  flex-flow: row;
+  color: white;
+  align-items: center;
+  align-self: start;
+  margin-right: auto;
+}
+.amazed > .head > a > span {
+  font-family: iranyekan;
+  font-size: 12px;
+}
+.amazed > .head > a > svg {
+  width: 18px;
+  height: 18px;
+}
+/* start amazedswiper */
+.amazed > .amazedswiper {
+  width: 100%;
+  height: 228px;
+  margin-top: 4px;
+}
+.amazed > .amazedswiper > .swiper-wrapper {
+  width: 100%;
+  height: 100%;
+  margin-right: 10px;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .swiper-slide {
+  width: 130px !important;
+  height: 100%;
+  display: block;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .slide-tabletdektop {
+  display: none;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .slide-one {
+  display: none;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .swiper-slide > a {
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .swiper-slide > a.first {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .swiper-slide > a > .image {
+  width: 114px;
+  height: 114px;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .swiper-slide > a > .image > img {
+  width: 114px;
+  height: 114px;
+}
+.amazed > .amazedswiper > .swiper-wrapper > .swiper-slide > a > .description {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin-top: 8px;
+  gap: 8px;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: clamp(9.6px, 2.5vw, 12px);
+  font-weight: 600;
+  line-height: 180%;
+  color: rgb(66, 66, 66);
+  width: 100%;
+  height: 40px;
+  font-family: iranyekan;
+  margin-bottom: 0px;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price {
+  width: 72%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  height: 40px;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .before {
+  width: 100%;
+  height: 16px;
+  display: flex;
+  gap: 4px;
+  justify-content: flex-start;
+  align-items: center;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .before
+  > .percent {
+  display: flex;
+  width: 34px;
+  height: 16px;
+  color: #fff;
+  padding: 0px 4px;
+  background-color: rgb(211, 47, 47);
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .before
+  > .percent
+  > .off {
+  width: 26px !important;
+  height: 16px !important;
+  line-height: 16px !important;
+  font-family: iranyekan;
+  font-size: clamp(9px, 2.5vw, 11px);
+  color: #fff;
+  font-weight: 600;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .before
+  > .amount {
+  width: 55%;
+  height: 16px;
+  margin-right: 0px;
+  font-family: iranyekan;
+  font-size: clamp(9px, 2.5vw, 11px);
+  text-decoration: line-through;
+  color: rgb(195, 198, 201);
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .after {
+  width: 85%;
+  height: 24px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .after
+  > .off-price {
+  width: 78%;
+  height: 24px;
+  margin-left: 2px;
+  font-family: iranyekan;
+  font-size: clamp(12px, 2.5vw, 16px);
+  line-height: 21px !important;
+  font-weight: 600;
+  color: black;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .after
+  > .toman {
+  width: 14px;
+  height: 24px;
+}
+.amazed
+  > .amazedswiper
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > .price
+  > .after
+  > .toman
+  > p {
+  width: 14px;
+  height: 24px;
+  font-family: iranyekan;
+  margin-right: 4px;
+  font-size: 8px;
+  color: black;
+  font-weight: bold;
+  line-height: 24px;
+  margin-bottom: 0px;
+}
+/* end amazedswiper */
+/* end amazed */
+

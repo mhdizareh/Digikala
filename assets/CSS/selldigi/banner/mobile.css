@@ -1,0 +1,265 @@
+.headermobile{
+    background-color: #fff;
+}
+.btn-danger{
+    position: fixed !important;
+    top: 16px;
+    z-index: 9999999999999;
+}
+
+
+/* start banner3 */
+.banner3{
+    background: linear-gradient(rgba(77, 3, 11, 0) 30%, rgb(107, 6, 17) 148.25%), url("/assets/Images/sell.banner.png");
+    background-size: cover;
+    object-fit: contain;
+    width: 100%;
+    height: 410px;
+    display: block;
+    padding: 210px 0 66px 0;
+
+}
+.banner3>.text{
+    height:127.6px;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+}
+.banner3>.text>p.title{
+    width: 100%;
+    height: 46.2px;
+    font-family: iyekan2;
+    font-size: 22px;
+    color: white;
+}
+.banner3>.text>p.txt{
+    width: 100%;
+    height: 29.4px;
+     font-family: iyekan1;
+    font-size: 14px;
+    color: white;
+}
+.banner3>.text>a{
+    display: flex;
+    flex-direction: row;
+   justify-content: center;
+   align-items: center;
+    width: 114.55px;
+    height: 40px;
+    background-color: #b21f3c;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+.banner3>.text>a>span{
+    font-family: iyekan1;
+    font-size: 12px;
+    color: white;
+    text-align: center;
+}
+
+
+.why{
+    width: 100%;
+    padding: 0px 16px;
+    height: 306px;
+    display: flex;
+    justify-content: center;
+    max-width: 1676px;
+}
+.why .all{
+    width: 100%;
+    height: 367px;
+    background-image: linear-gradient(266.12deg, #a41935 -3.99%, #811229 114.06%);
+    /* display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:center ; */
+    border-radius: 16px;
+    overflow: hidden;
+    z-index: 2;
+    position: relative;
+}
+.why .all>.godown{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-top-right-radius: 16px;
+    display: flex;
+    /* flex-direction: row; */
+    align-items: center;
+    justify-content: center;
+    /* position: absolute; */
+    right: 0px;
+}
+.why .all>.godown>a>svg{
+    width: 24px;
+    height: 24px;
+    
+}
+.why .all>.videopart{
+    width: 100%;
+    height: clamp(311px,90vw,327px);
+    padding: 8px;
+   
+}
+.why .all>.videopart>.title{
+    width: 100%;
+    height: 124.15px;
+    display: flex;
+    flex-direction: column;
+}
+.why .all>.videopart>.title>.titr{
+    width: 100%;
+    height: 80.2px;
+    padding: 12px 0;
+    display: flex;
+    flex-direction: column;
+}
+.why .all>.videopart>.title>.titr>p{
+    width: 100%;
+    height: 46.2px;
+    font-family: iyekan1;
+    font-size: 22px;
+    color: white;
+}
+.why .all>.videopart>.title>.titr>.line{
+    width: 70px;
+    height: 2px;
+    background-color: #fff;
+    margin-top: 8px;
+}
+.why .all>.videopart>.title>p{
+    width: 100%;
+    height: 27.95px;
+    margin-top: 16px;
+    font-family: iyekan1;
+    font-size: 14px;
+    color: white;
+}
+.why .all>.videopart>.video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* width: 312px; */
+    height: 175px;
+    border-radius: 8px;
+    margin: 12px auto;
+    margin-bottom: 0px;
+    padding: 0;
+}
+
+.why .all>.videopart>.video>img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 8px;
+    object-fit: contain;
+}
+/* end banner3 */
+
+
+
+/* start reasons */
+.reasons{
+    width: 95%;
+    height: 473.41px;
+    padding: 0 16px;
+    margin:350px auto 0;
+}
+.reasons>.container1{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.reasons>.container1>.title{
+    width: 100%;
+    height: 67.6px;
+    padding: 12px 0;
+    display: flex;
+    flex-direction: column;
+}
+.reasons>.container1>.title>span{
+    font-family: iyekan1;
+    font-size: 16px;
+    color: rgb(63, 64, 100);
+}
+.reasons>.container1>.title>.line{
+    width: 70px;
+    height: 2px;
+    background-color: #a41935;
+    margin-top: 8px;
+}
+.reasons>.container1>.row{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+}
+.reasons>.container1>.row>.col{
+    height: 135.27px;
+    max-width: 50%;
+    flex: 0 0 50%;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.reasons>.container1>.row>.col>.card{
+    width: 100%;
+    height: 100%;
+    border-radius: 0; 
+    border: none;
+}
+.reasons>.container1>.row>.col>.card>.card-body{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+     align-items: center;
+     padding: 8px;
+}
+.reasons>.container1>.row>.col>.card>.card-body>.svg{
+    width: 100%;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+   
+}
+.reasons>.container1>.row>.col>.card>.card-body>.svg>svg{
+    width: 32px;
+    height: 32px;
+}
+.reasons>.container1>.row>.col>.card>.card-body>.title{
+    width: 100%;
+    height: 70px;
+    padding: 12px 0;
+    display: flex;
+    flex-direction:column ;
+   justify-content: space-between;
+}
+.reasons>.container1>.row>.col>.card>.card-body>.title>p{
+    width: 100%;
+   line-height: 250%;
+    font-family: iyekan1;
+    font-size: 14px;
+    color: rgb(63, 64, 100);
+}
+.reasons>.container1>.row>.col>.card>.card-body>.title>.line{
+    width: 70px;
+    height: 2px;
+    background-color: rgb(224, 224, 226);
+    margin-top: 8px;
+}
+.reasons>.container1>.row>.col>.card>.card-body>.descript{
+    width: 100%;
+    height: 23.87px;
+}
+.reasons>.container1>.row>.col>.card>.card-body>.descript>p{
+    width: 100%;
+    height: 23.87px;
+    font-family: iyekan1;
+    font-size: 11px;
+    color: rgb(63, 64, 100);
+}
+/* end reasons */

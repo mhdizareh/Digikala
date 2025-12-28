@@ -1,0 +1,221 @@
+.most-sells {
+  width: 100%;
+  max-width: 1336px;
+  height: 403.7px;
+  margin: auto;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+.most-sells > .main {
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgb(224, 224, 226);
+  
+  border-radius: 16px;
+  padding: 16px 0;
+  display: flex;
+  flex-direction: column;
+}
+.most-sells > .main > .header {
+  width: 100%;
+  height: 44.1px;
+  display: flex;
+  justify-content: center;
+}
+.most-sells > .main > .header > .title {
+  /* width: 199px; */
+  height: 44.1px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  /* align-items: center; */
+  white-space: nowrap;
+}
+.most-sells > .main > .header > .title > svg {
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+}
+.most-sells > .main > .header > .title > p {
+  font-family: iranyekanbold;
+  font-size: 20px;
+}
+
+/* start bestsellers */
+.most-sells > .main > .bestsellerswiper1 {
+  width: 100%;
+  height: 298px;
+  margin-top: 28px;
+  padding: 0 8px;
+}
+.most-sells > .main > .bestsellerswiper1 > .swiper-wrapper {
+  width: 100% !important;
+  height: 100%;
+  justify-content: space-between;
+  margin-right: 16px;
+}
+.most-sells > .main > .bestsellerswiper1 > .swiper-wrapper > .swiper-slide {
+    display: flex;
+  width: clamp(229px, 22vw, 314px);
+  height: 86px !important;
+  /* margin-bottom: 8px; */
+  margin-left: 20px;
+}
+.most-sells > .main > .bestsellerswiper1 > .swiper-wrapper > .swiper-slide > a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .img {
+  width: 86px;
+  height: 100%;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .img
+  > .img {
+  width: 86px;
+  height: 86px;
+  margin-left: 12px;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > span {
+  line-height: 86px;
+  color: rgb(25, 191, 211);
+  font-family: iranyekanbold;
+  font-size: 24px;
+  margin-left: 12px;
+}
+
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .caption {
+  width: 112.09px;
+  height: 86px;
+  display: flex;
+  align-items: center;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .caption
+  > p {
+  width: 100%;
+  height: 52.08px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font-family: iranyekan;
+  font-size: 12px;
+  line-height: 220%;
+  text-align: start;
+  color: rgb(63, 64, 100);
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .caption
+  > p::before {
+  background-color: #f0f0f1;
+  content: "";
+  display: block;
+  height: 1px;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 112.09px;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description {
+  width: 241.73px;
+  height: 47.74px;
+  position: relative;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > p {
+  width: 100%;
+  height: 47.74px;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > p
+  > span.num {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: red;
+  color: white;
+  font-family: iranyekan;
+  border-radius: 50%;
+}
+.most-sells
+  > .main
+  > .bestsellerswiper1
+  > .swiper-wrapper
+  > .swiper-slide
+  > a
+  > .description
+  > p
+  > span.text {
+  font-family: iranyekan;
+  display: inline-block;
+  font-size: 12px;
+  width: 241.73px;
+  height: 39.47px;
+  line-height: 200%;
+  text-align: start;
+  position: absolute;
+  top: 0;
+  right: 30px;
+  color: rgb(65, 65, 65);
+}
+/* end bestsellers */
